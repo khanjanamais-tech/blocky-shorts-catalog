@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-27",
   "counts": {
-    "sets": 31,
+    "sets": 37,
     "moods": 9,
     "characters": 39,
     "expressions": 41,
@@ -12,6 +12,7 @@
     {
       "name": "plaza",
       "interior": false,
+      "large": false,
       "spots": [
         "center",
         "front",
@@ -29,6 +30,7 @@
     {
       "name": "street",
       "interior": false,
+      "large": false,
       "spots": [
         "sidewalk",
         "center",
@@ -45,6 +47,7 @@
     {
       "name": "living_room",
       "interior": true,
+      "large": false,
       "spots": [
         "sofa",
         "sofa2",
@@ -60,6 +63,7 @@
     {
       "name": "bedroom",
       "interior": true,
+      "large": false,
       "spots": [
         "bed",
         "bedside",
@@ -74,6 +78,7 @@
     {
       "name": "classroom",
       "interior": true,
+      "large": false,
       "spots": [
         "teacher",
         "board",
@@ -92,6 +97,7 @@
     {
       "name": "office",
       "interior": true,
+      "large": false,
       "spots": [
         "center",
         "cooler",
@@ -110,6 +116,7 @@
     {
       "name": "farm",
       "interior": false,
+      "large": false,
       "spots": [
         "barn",
         "field",
@@ -124,6 +131,7 @@
     {
       "name": "clinic",
       "interior": true,
+      "large": false,
       "spots": [
         "chair",
         "doctor",
@@ -137,6 +145,7 @@
     {
       "name": "studio",
       "interior": false,
+      "large": false,
       "spots": [
         "center",
         "left",
@@ -149,6 +158,7 @@
     {
       "name": "cafe",
       "interior": true,
+      "large": false,
       "spots": [
         "barista",
         "counter",
@@ -167,6 +177,7 @@
     {
       "name": "convenience_store",
       "interior": true,
+      "large": false,
       "spots": [
         "center",
         "fridge",
@@ -183,6 +194,7 @@
     {
       "name": "courtroom",
       "interior": true,
+      "large": false,
       "spots": [
         "judge",
         "witness",
@@ -199,6 +211,7 @@
     {
       "name": "lab",
       "interior": true,
+      "large": false,
       "spots": [
         "button",
         "console",
@@ -215,6 +228,7 @@
     {
       "name": "restaurant",
       "interior": true,
+      "large": false,
       "spots": [
         "chef",
         "counter",
@@ -232,6 +246,7 @@
     {
       "name": "gym",
       "interior": true,
+      "large": false,
       "spots": [
         "bench",
         "rack",
@@ -248,6 +263,7 @@
     {
       "name": "beach",
       "interior": false,
+      "large": false,
       "spots": [
         "center",
         "towel",
@@ -265,6 +281,7 @@
     {
       "name": "night_market",
       "interior": false,
+      "large": false,
       "spots": [
         "center",
         "vendor1",
@@ -283,6 +300,7 @@
     {
       "name": "rooftop",
       "interior": false,
+      "large": false,
       "spots": [
         "center",
         "edge",
@@ -298,6 +316,7 @@
     {
       "name": "subway",
       "interior": true,
+      "large": false,
       "spots": [
         "platform",
         "train_door",
@@ -314,6 +333,7 @@
     {
       "name": "park",
       "interior": false,
+      "large": false,
       "spots": [
         "center",
         "bridge",
@@ -330,6 +350,7 @@
     {
       "name": "bank",
       "interior": true,
+      "large": false,
       "spots": [
         "vault",
         "teller",
@@ -346,6 +367,7 @@
     {
       "name": "stage",
       "interior": true,
+      "large": false,
       "spots": [
         "center",
         "host",
@@ -362,6 +384,7 @@
     {
       "name": "elevator",
       "interior": true,
+      "large": false,
       "spots": [
         "center",
         "buttons",
@@ -376,6 +399,7 @@
     {
       "name": "space",
       "interior": true,
+      "large": false,
       "spots": [
         "captain",
         "helm",
@@ -392,6 +416,7 @@
     {
       "name": "dungeon",
       "interior": true,
+      "large": false,
       "spots": [
         "throne",
         "cell",
@@ -407,6 +432,7 @@
     {
       "name": "suburb",
       "interior": false,
+      "large": false,
       "spots": [
         "road",
         "center",
@@ -424,6 +450,7 @@
     {
       "name": "kitchen",
       "interior": true,
+      "large": false,
       "spots": [
         "counter",
         "center",
@@ -439,6 +466,7 @@
     {
       "name": "hospital",
       "interior": true,
+      "large": false,
       "spots": [
         "bed",
         "bedside",
@@ -454,6 +482,7 @@
     {
       "name": "cinema",
       "interior": true,
+      "large": false,
       "spots": [
         "seat1",
         "seat2",
@@ -470,6 +499,7 @@
     {
       "name": "amusement_park",
       "interior": false,
+      "large": false,
       "spots": [
         "center",
         "wheel",
@@ -485,6 +515,7 @@
     {
       "name": "thai_temple",
       "interior": false,
+      "large": false,
       "spots": [
         "center",
         "courtyard",
@@ -496,6 +527,105 @@
       "defaultMood": "twilight",
       "th": "วัดไทย / โคมลอย",
       "img": "thumbs/sets/thai_temple.jpg"
+    },
+    {
+      "name": "city_downtown",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "crosswalk",
+        "sidewalk",
+        "park",
+        "avenue_n",
+        "avenue_s",
+        "rooftop",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "มหานครใจกลางเมือง (360° ใหญ่)",
+      "img": "thumbs/sets/city_downtown.jpg"
+    },
+    {
+      "name": "town_square",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "clock",
+        "town_hall",
+        "houses",
+        "park",
+        "shops",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "เมืองเล็กครบวงจร หอนาฬิกา (360° ใหญ่)",
+      "img": "thumbs/sets/town_square.jpg"
+    },
+    {
+      "name": "bangkok_soi",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "soi",
+        "stall",
+        "tuktuk",
+        "skywalk",
+        "aerial"
+      ],
+      "defaultMood": "sunset",
+      "th": "เมืองไทย ซอยตลาด & รถไฟฟ้า BTS (360° ใหญ่)",
+      "img": "thumbs/sets/bangkok_soi.jpg"
+    },
+    {
+      "name": "cyber_city",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "boulevard",
+        "kiosk",
+        "bridge",
+        "rooftop",
+        "aerial"
+      ],
+      "defaultMood": "night",
+      "th": "เมืองไซเบอร์พังก์นีออน รถบิน (360° ใหญ่)",
+      "img": "thumbs/sets/cyber_city.jpg"
+    },
+    {
+      "name": "japanese_town",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "bridge",
+        "center",
+        "street",
+        "torii",
+        "canal",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "เมืองญี่ปุ่น ซากุระ คลอง & ฟูจิ (360° ใหญ่)",
+      "img": "thumbs/sets/japanese_town.jpg"
+    },
+    {
+      "name": "medieval_kingdom",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "market",
+        "castle_road",
+        "gate",
+        "windmill",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "อาณาจักรยุคกลาง ปราสาท & กังหัน (360° ใหญ่)",
+      "img": "thumbs/sets/medieval_kingdom.jpg"
     }
   ],
   "moods": [
