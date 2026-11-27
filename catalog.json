@@ -5,8 +5,8 @@
     "moods": 9,
     "characters": 39,
     "expressions": 41,
-    "props": 61,
-    "actions": 41
+    "props": 62,
+    "actions": 42
   },
   "sets": [
     {
@@ -1282,6 +1282,10 @@
     {
       "name": "mailbox",
       "img": "thumbs/props/mailbox.jpg"
+    },
+    {
+      "name": "mushroom",
+      "img": "thumbs/props/mushroom.jpg"
     }
   ],
   "actions": [
@@ -1325,6 +1329,7 @@
     "runplace",
     "headhold",
     "flip",
+    "bowleg",
     "pose"
   ]
 }
