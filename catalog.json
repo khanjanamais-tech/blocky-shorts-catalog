@@ -3,10 +3,10 @@
   "counts": {
     "sets": 39,
     "moods": 9,
-    "characters": 40,
+    "characters": 41,
     "expressions": 41,
-    "props": 72,
-    "actions": 42
+    "props": 73,
+    "actions": 47
   },
   "sets": [
     {
@@ -909,6 +909,11 @@
       "name": "elementalist",
       "th": "จอมเวทธาตุ",
       "img": "thumbs/characters/elementalist.jpg"
+    },
+    {
+      "name": "bodybuilder",
+      "th": "bodybuilder",
+      "img": "thumbs/characters/bodybuilder.jpg"
     }
   ],
   "expressions": [
@@ -1365,6 +1370,10 @@
     {
       "name": "living_house",
       "img": "thumbs/props/living_house.jpg"
+    },
+    {
+      "name": "soap",
+      "img": "thumbs/props/soap.jpg"
     }
   ],
   "actions": [
@@ -1409,6 +1418,11 @@
     "headhold",
     "flip",
     "bowleg",
+    "bowpose",
+    "bowgrow",
+    "headgrow",
+    "necklen",
+    "floatup",
     "pose"
   ]
 }
