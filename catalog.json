@@ -5,7 +5,7 @@
     "moods": 9,
     "characters": 40,
     "expressions": 41,
-    "props": 71,
+    "props": 72,
     "actions": 42
   },
   "sets": [
@@ -1361,6 +1361,10 @@
     {
       "name": "shadow_monster",
       "img": "thumbs/props/shadow_monster.jpg"
+    },
+    {
+      "name": "living_house",
+      "img": "thumbs/props/living_house.jpg"
     }
   ],
   "actions": [
