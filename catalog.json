@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-11-28",
   "counts": {
-    "sets": 38,
+    "sets": 39,
     "moods": 9,
     "characters": 40,
     "expressions": 41,
-    "props": 68,
+    "props": 71,
     "actions": 42
   },
   "sets": [
@@ -643,6 +643,23 @@
       "defaultMood": "twilight",
       "th": "วิหารศิลา 4 ธาตุ (ปลุกพลังธาตุ)",
       "img": "thumbs/sets/element_sanctum.jpg"
+    },
+    {
+      "name": "cat_plaza",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "statue",
+        "center",
+        "front",
+        "left",
+        "right",
+        "road",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "cat_plaza",
+      "img": "thumbs/sets/cat_plaza.jpg"
     }
   ],
   "moods": [
@@ -1332,6 +1349,18 @@
     {
       "name": "salt_shaker",
       "img": "thumbs/props/salt_shaker.jpg"
+    },
+    {
+      "name": "cat_statue",
+      "img": "thumbs/props/cat_statue.jpg"
+    },
+    {
+      "name": "phone_selfie",
+      "img": "thumbs/props/phone_selfie.jpg"
+    },
+    {
+      "name": "shadow_monster",
+      "img": "thumbs/props/shadow_monster.jpg"
     }
   ],
   "actions": [
