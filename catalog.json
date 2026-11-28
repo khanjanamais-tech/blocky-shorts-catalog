@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "counts": {
-    "sets": 37,
+    "sets": 38,
     "moods": 9,
-    "characters": 39,
+    "characters": 40,
     "expressions": 41,
-    "props": 62,
+    "props": 68,
     "actions": 42
   },
   "sets": [
@@ -626,6 +626,23 @@
       "defaultMood": "day",
       "th": "อาณาจักรยุคกลาง ปราสาท & กังหัน (360° ใหญ่)",
       "img": "thumbs/sets/medieval_kingdom.jpg"
+    },
+    {
+      "name": "element_sanctum",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "center",
+        "altar",
+        "judge",
+        "left",
+        "right",
+        "steps",
+        "far"
+      ],
+      "defaultMood": "twilight",
+      "th": "วิหารศิลา 4 ธาตุ (ปลุกพลังธาตุ)",
+      "img": "thumbs/sets/element_sanctum.jpg"
     }
   ],
   "moods": [
@@ -870,6 +887,11 @@
       "name": "guard",
       "th": "รปภ./บอดี้การ์ด",
       "img": "thumbs/characters/guard.jpg"
+    },
+    {
+      "name": "elementalist",
+      "th": "จอมเวทธาตุ",
+      "img": "thumbs/characters/elementalist.jpg"
     }
   ],
   "expressions": [
@@ -1286,6 +1308,30 @@
     {
       "name": "mushroom",
       "img": "thumbs/props/mushroom.jpg"
+    },
+    {
+      "name": "fire_orb",
+      "img": "thumbs/props/fire_orb.jpg"
+    },
+    {
+      "name": "water_orb",
+      "img": "thumbs/props/water_orb.jpg"
+    },
+    {
+      "name": "wind_vortex",
+      "img": "thumbs/props/wind_vortex.jpg"
+    },
+    {
+      "name": "earth_rock",
+      "img": "thumbs/props/earth_rock.jpg"
+    },
+    {
+      "name": "element_staff",
+      "img": "thumbs/props/element_staff.jpg"
+    },
+    {
+      "name": "salt_shaker",
+      "img": "thumbs/props/salt_shaker.jpg"
     }
   ],
   "actions": [
