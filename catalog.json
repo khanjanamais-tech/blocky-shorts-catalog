@@ -1,12 +1,12 @@
 {
   "updatedAt": "2026-11-28",
   "counts": {
-    "sets": 39,
+    "sets": 40,
     "moods": 9,
     "characters": 41,
     "expressions": 41,
-    "props": 73,
-    "actions": 47
+    "props": 75,
+    "actions": 50
   },
   "sets": [
     {
@@ -660,6 +660,25 @@
       "defaultMood": "day",
       "th": "cat_plaza",
       "img": "thumbs/sets/cat_plaza.jpg"
+    },
+    {
+      "name": "stadium",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "center",
+        "kickoff",
+        "left",
+        "right",
+        "striker",
+        "goal",
+        "podium",
+        "sideline",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "stadium",
+      "img": "thumbs/sets/stadium.jpg"
     }
   ],
   "moods": [
@@ -1374,6 +1393,14 @@
     {
       "name": "soap",
       "img": "thumbs/props/soap.jpg"
+    },
+    {
+      "name": "soccer_ball",
+      "img": "thumbs/props/soccer_ball.jpg"
+    },
+    {
+      "name": "world_cup",
+      "img": "thumbs/props/world_cup.jpg"
     }
   ],
   "actions": [
@@ -1423,6 +1450,9 @@
     "headgrow",
     "necklen",
     "floatup",
+    "kick",
+    "dribble",
+    "siuu",
     "pose"
   ]
 }
