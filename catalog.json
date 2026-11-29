@@ -5,7 +5,7 @@
     "moods": 9,
     "characters": 41,
     "expressions": 41,
-    "props": 88,
+    "props": 89,
     "actions": 51
   },
   "sets": [
@@ -1482,6 +1482,10 @@
     {
       "name": "lego_shelf",
       "img": "thumbs/props/lego_shelf.jpg"
+    },
+    {
+      "name": "pickle",
+      "img": "thumbs/props/pickle.jpg"
     }
   ],
   "actions": [
