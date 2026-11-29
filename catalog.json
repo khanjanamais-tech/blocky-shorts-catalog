@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "counts": {
     "sets": 40,
     "moods": 9,
     "characters": 41,
     "expressions": 41,
-    "props": 75,
-    "actions": 50
+    "props": 78,
+    "actions": 51
   },
   "sets": [
     {
@@ -1401,6 +1401,18 @@
     {
       "name": "world_cup",
       "img": "thumbs/props/world_cup.jpg"
+    },
+    {
+      "name": "larb_plate",
+      "img": "thumbs/props/larb_plate.jpg"
+    },
+    {
+      "name": "sticky_rice",
+      "img": "thumbs/props/sticky_rice.jpg"
+    },
+    {
+      "name": "kratib",
+      "img": "thumbs/props/kratib.jpg"
     }
   ],
   "actions": [
@@ -1453,6 +1465,7 @@
     "kick",
     "dribble",
     "siuu",
+    "dip",
     "pose"
   ]
 }
