@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-11-29",
   "counts": {
-    "sets": 40,
+    "sets": 41,
     "moods": 9,
     "characters": 41,
     "expressions": 41,
-    "props": 80,
+    "props": 81,
     "actions": 51
   },
   "sets": [
@@ -679,6 +679,20 @@
       "defaultMood": "day",
       "th": "stadium",
       "img": "thumbs/sets/stadium.jpg"
+    },
+    {
+      "name": "car_interior",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "driver",
+        "passenger",
+        "center",
+        "mirror"
+      ],
+      "defaultMood": "day",
+      "th": "car_interior",
+      "img": "thumbs/sets/car_interior.jpg"
     }
   ],
   "moods": [
@@ -1421,6 +1435,10 @@
     {
       "name": "hammer",
       "img": "thumbs/props/hammer.jpg"
+    },
+    {
+      "name": "uv_duck",
+      "img": "thumbs/props/uv_duck.jpg"
     }
   ],
   "actions": [
