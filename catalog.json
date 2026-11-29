@@ -5,7 +5,7 @@
     "moods": 9,
     "characters": 41,
     "expressions": 41,
-    "props": 78,
+    "props": 80,
     "actions": 51
   },
   "sets": [
@@ -1413,6 +1413,14 @@
     {
       "name": "kratib",
       "img": "thumbs/props/kratib.jpg"
+    },
+    {
+      "name": "beetle_car",
+      "img": "thumbs/props/beetle_car.jpg"
+    },
+    {
+      "name": "hammer",
+      "img": "thumbs/props/hammer.jpg"
     }
   ],
   "actions": [
