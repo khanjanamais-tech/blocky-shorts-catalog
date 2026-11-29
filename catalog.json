@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-11-29",
   "counts": {
-    "sets": 41,
+    "sets": 42,
     "moods": 9,
     "characters": 41,
     "expressions": 41,
-    "props": 81,
+    "props": 88,
     "actions": 51
   },
   "sets": [
@@ -693,6 +693,21 @@
       "defaultMood": "day",
       "th": "car_interior",
       "img": "thumbs/sets/car_interior.jpg"
+    },
+    {
+      "name": "lego_town",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "center",
+        "front",
+        "left",
+        "right",
+        "porch"
+      ],
+      "defaultMood": "day",
+      "th": "lego_town",
+      "img": "thumbs/sets/lego_town.jpg"
     }
   ],
   "moods": [
@@ -1439,6 +1454,34 @@
     {
       "name": "uv_duck",
       "img": "thumbs/props/uv_duck.jpg"
+    },
+    {
+      "name": "lego_kitty",
+      "img": "thumbs/props/lego_kitty.jpg"
+    },
+    {
+      "name": "lego_kuromi",
+      "img": "thumbs/props/lego_kuromi.jpg"
+    },
+    {
+      "name": "lego_cinnamoroll",
+      "img": "thumbs/props/lego_cinnamoroll.jpg"
+    },
+    {
+      "name": "lego_pooh",
+      "img": "thumbs/props/lego_pooh.jpg"
+    },
+    {
+      "name": "lego_spongebob",
+      "img": "thumbs/props/lego_spongebob.jpg"
+    },
+    {
+      "name": "lego_house_mini",
+      "img": "thumbs/props/lego_house_mini.jpg"
+    },
+    {
+      "name": "lego_shelf",
+      "img": "thumbs/props/lego_shelf.jpg"
     }
   ],
   "actions": [
