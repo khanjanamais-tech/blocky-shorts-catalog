@@ -5,7 +5,7 @@
     "moods": 9,
     "characters": 43,
     "expressions": 41,
-    "props": 94,
+    "props": 97,
     "actions": 51
   },
   "sets": [
@@ -1516,6 +1516,18 @@
     {
       "name": "khaen",
       "img": "thumbs/props/khaen.jpg"
+    },
+    {
+      "name": "bird_nest",
+      "img": "thumbs/props/bird_nest.jpg"
+    },
+    {
+      "name": "mystery_egg",
+      "img": "thumbs/props/mystery_egg.jpg"
+    },
+    {
+      "name": "spirit_bird",
+      "img": "thumbs/props/spirit_bird.jpg"
     }
   ],
   "actions": [
