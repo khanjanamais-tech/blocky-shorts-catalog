@@ -3,9 +3,9 @@
   "counts": {
     "sets": 42,
     "moods": 9,
-    "characters": 41,
+    "characters": 43,
     "expressions": 41,
-    "props": 91,
+    "props": 94,
     "actions": 51
   },
   "sets": [
@@ -960,8 +960,18 @@
     },
     {
       "name": "bodybuilder",
-      "th": "bodybuilder",
+      "th": "นักกล้าม",
       "img": "thumbs/characters/bodybuilder.jpg"
+    },
+    {
+      "name": "isan",
+      "th": "คนอีสาน (เสื้อหม้อห้อม+ผ้าขาวม้า)",
+      "img": "thumbs/characters/isan.jpg"
+    },
+    {
+      "name": "isan_girl",
+      "th": "สาวอีสาน (ผ้าซิ่น+ผ้าขาวม้า)",
+      "img": "thumbs/characters/isan_girl.jpg"
     }
   ],
   "expressions": [
@@ -1494,6 +1504,18 @@
     {
       "name": "mini_fan",
       "img": "thumbs/props/mini_fan.jpg"
+    },
+    {
+      "name": "megaphone",
+      "img": "thumbs/props/megaphone.jpg"
+    },
+    {
+      "name": "protest_sign",
+      "img": "thumbs/props/protest_sign.jpg"
+    },
+    {
+      "name": "khaen",
+      "img": "thumbs/props/khaen.jpg"
     }
   ],
   "actions": [
