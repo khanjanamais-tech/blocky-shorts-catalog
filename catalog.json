@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "counts": {
     "sets": 42,
     "moods": 9,
     "characters": 41,
     "expressions": 41,
-    "props": 89,
+    "props": 91,
     "actions": 51
   },
   "sets": [
@@ -1486,6 +1486,14 @@
     {
       "name": "pickle",
       "img": "thumbs/props/pickle.jpg"
+    },
+    {
+      "name": "giant_basket",
+      "img": "thumbs/props/giant_basket.jpg"
+    },
+    {
+      "name": "mini_fan",
+      "img": "thumbs/props/mini_fan.jpg"
     }
   ],
   "actions": [
