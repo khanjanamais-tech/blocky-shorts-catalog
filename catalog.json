@@ -5,8 +5,8 @@
     "moods": 9,
     "characters": 43,
     "expressions": 41,
-    "props": 100,
-    "actions": 51
+    "props": 101,
+    "actions": 52
   },
   "sets": [
     {
@@ -1540,6 +1540,10 @@
     {
       "name": "cockroach",
       "img": "thumbs/props/cockroach.jpg"
+    },
+    {
+      "name": "hand_gripper",
+      "img": "thumbs/props/hand_gripper.jpg"
     }
   ],
   "actions": [
@@ -1593,6 +1597,7 @@
     "dribble",
     "siuu",
     "dip",
+    "squeeze",
     "pose"
   ]
 }
