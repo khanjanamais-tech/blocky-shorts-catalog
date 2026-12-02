@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "counts": {
     "sets": 42,
     "moods": 9,
     "characters": 43,
     "expressions": 41,
-    "props": 97,
+    "props": 100,
     "actions": 51
   },
   "sets": [
@@ -1528,6 +1528,18 @@
     {
       "name": "spirit_bird",
       "img": "thumbs/props/spirit_bird.jpg"
+    },
+    {
+      "name": "lion",
+      "img": "thumbs/props/lion.jpg"
+    },
+    {
+      "name": "bear",
+      "img": "thumbs/props/bear.jpg"
+    },
+    {
+      "name": "cockroach",
+      "img": "thumbs/props/cockroach.jpg"
     }
   ],
   "actions": [
