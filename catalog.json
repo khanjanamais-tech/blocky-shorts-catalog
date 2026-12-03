@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-03",
   "counts": {
-    "sets": 42,
+    "sets": 43,
     "moods": 9,
     "characters": 43,
     "expressions": 41,
@@ -708,6 +708,26 @@
       "defaultMood": "day",
       "th": "lego_town",
       "img": "thumbs/sets/lego_town.jpg"
+    },
+    {
+      "name": "warping_town",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "inside",
+        "fence",
+        "fence_left",
+        "fence_right",
+        "outside",
+        "outside_far",
+        "camp",
+        "reunion",
+        "aerial",
+        "rocks"
+      ],
+      "defaultMood": "day",
+      "th": "warping_town",
+      "img": "thumbs/sets/warping_town.jpg"
     }
   ],
   "moods": [
