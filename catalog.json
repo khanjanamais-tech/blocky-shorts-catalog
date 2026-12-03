@@ -5,7 +5,7 @@
     "moods": 9,
     "characters": 43,
     "expressions": 41,
-    "props": 104,
+    "props": 106,
     "actions": 52
   },
   "sets": [
@@ -1556,6 +1556,14 @@
     {
       "name": "torch",
       "img": "thumbs/props/torch.jpg"
+    },
+    {
+      "name": "bodywash",
+      "img": "thumbs/props/bodywash.jpg"
+    },
+    {
+      "name": "stink_cloud",
+      "img": "thumbs/props/stink_cloud.jpg"
     }
   ],
   "actions": [
