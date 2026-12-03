@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "counts": {
     "sets": 42,
     "moods": 9,
     "characters": 43,
     "expressions": 41,
-    "props": 101,
+    "props": 104,
     "actions": 52
   },
   "sets": [
@@ -1544,6 +1544,18 @@
     {
       "name": "hand_gripper",
       "img": "thumbs/props/hand_gripper.jpg"
+    },
+    {
+      "name": "oreo",
+      "img": "thumbs/props/oreo.jpg"
+    },
+    {
+      "name": "krapow_veggie",
+      "img": "thumbs/props/krapow_veggie.jpg"
+    },
+    {
+      "name": "torch",
+      "img": "thumbs/props/torch.jpg"
     }
   ],
   "actions": [
