@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-12-04",
   "counts": {
-    "sets": 43,
+    "sets": 44,
     "moods": 9,
     "characters": 43,
-    "expressions": 41,
-    "props": 111,
+    "expressions": 44,
+    "props": 115,
     "actions": 52
   },
   "sets": [
@@ -728,6 +728,20 @@
       "defaultMood": "day",
       "th": "warping_town",
       "img": "thumbs/sets/warping_town.jpg"
+    },
+    {
+      "name": "bathroom",
+      "interior": true,
+      "large": false,
+      "spots": [
+        "mirror",
+        "mirror_sit",
+        "door",
+        "center"
+      ],
+      "defaultMood": "day",
+      "th": "ห้องน้ำบ้าน (กระจก + ประตู)",
+      "img": "thumbs/sets/bathroom.jpg"
     }
   ],
   "moods": [
@@ -1158,6 +1172,18 @@
     {
       "name": "uwu",
       "img": "thumbs/expressions/uwu.jpg"
+    },
+    {
+      "name": "teary_smile",
+      "img": "thumbs/expressions/teary_smile.jpg"
+    },
+    {
+      "name": "blush_awkward",
+      "img": "thumbs/expressions/blush_awkward.jpg"
+    },
+    {
+      "name": "stoic",
+      "img": "thumbs/expressions/stoic.jpg"
     }
   ],
   "props": [
@@ -1604,6 +1630,22 @@
     {
       "name": "gold_necklace",
       "img": "thumbs/props/gold_necklace.jpg"
+    },
+    {
+      "name": "holo_memory",
+      "img": "thumbs/props/holo_memory.jpg"
+    },
+    {
+      "name": "usb_drive",
+      "img": "thumbs/props/usb_drive.jpg"
+    },
+    {
+      "name": "report_card",
+      "img": "thumbs/props/report_card.jpg"
+    },
+    {
+      "name": "diploma",
+      "img": "thumbs/props/diploma.jpg"
     }
   ],
   "actions": [
