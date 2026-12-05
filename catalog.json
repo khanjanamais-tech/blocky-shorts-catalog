@@ -5,8 +5,8 @@
     "moods": 9,
     "characters": 43,
     "expressions": 44,
-    "props": 119,
-    "actions": 53
+    "props": 121,
+    "actions": 54
   },
   "sets": [
     {
@@ -1662,6 +1662,14 @@
     {
       "name": "weight_aura",
       "img": "thumbs/props/weight_aura.jpg"
+    },
+    {
+      "name": "hot_phone",
+      "img": "thumbs/props/hot_phone.jpg"
+    },
+    {
+      "name": "vexor_k38",
+      "img": "thumbs/props/vexor_k38.jpg"
     }
   ],
   "actions": [
@@ -1717,6 +1725,7 @@
     "dip",
     "squeeze",
     "hunch",
+    "wai",
     "pose"
   ]
 }
