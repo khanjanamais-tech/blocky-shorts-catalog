@@ -5,7 +5,7 @@
     "moods": 9,
     "characters": 43,
     "expressions": 44,
-    "props": 121,
+    "props": 122,
     "actions": 54
   },
   "sets": [
@@ -1670,6 +1670,10 @@
     {
       "name": "vexor_k38",
       "img": "thumbs/props/vexor_k38.jpg"
+    },
+    {
+      "name": "breath_spray",
+      "img": "thumbs/props/breath_spray.jpg"
     }
   ],
   "actions": [
