@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "counts": {
     "sets": 44,
     "moods": 9,
     "characters": 43,
     "expressions": 44,
-    "props": 115,
-    "actions": 52
+    "props": 119,
+    "actions": 53
   },
   "sets": [
     {
@@ -1646,6 +1646,22 @@
     {
       "name": "diploma",
       "img": "thumbs/props/diploma.jpg"
+    },
+    {
+      "name": "calendar",
+      "img": "thumbs/props/calendar.jpg"
+    },
+    {
+      "name": "garland",
+      "img": "thumbs/props/garland.jpg"
+    },
+    {
+      "name": "glasses_box",
+      "img": "thumbs/props/glasses_box.jpg"
+    },
+    {
+      "name": "weight_aura",
+      "img": "thumbs/props/weight_aura.jpg"
     }
   ],
   "actions": [
@@ -1700,6 +1716,7 @@
     "siuu",
     "dip",
     "squeeze",
+    "hunch",
     "pose"
   ]
 }
