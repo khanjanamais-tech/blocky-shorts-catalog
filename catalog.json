@@ -5,7 +5,7 @@
     "moods": 9,
     "characters": 43,
     "expressions": 60,
-    "props": 122,
+    "props": 123,
     "actions": 105
   },
   "sets": [
@@ -1738,6 +1738,10 @@
     {
       "name": "breath_spray",
       "img": "thumbs/props/breath_spray.jpg"
+    },
+    {
+      "name": "red_thread",
+      "img": "thumbs/props/red_thread.jpg"
     }
   ],
   "actions": [
