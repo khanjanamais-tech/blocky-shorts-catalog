@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "counts": {
     "sets": 44,
     "moods": 9,
     "characters": 43,
-    "expressions": 44,
+    "expressions": 60,
     "props": 122,
-    "actions": 54
+    "actions": 105
   },
   "sets": [
     {
@@ -1184,6 +1184,70 @@
     {
       "name": "stoic",
       "img": "thumbs/expressions/stoic.jpg"
+    },
+    {
+      "name": "hold_laugh",
+      "img": "thumbs/expressions/hold_laugh.jpg"
+    },
+    {
+      "name": "side_eye",
+      "img": "thumbs/expressions/side_eye.jpg"
+    },
+    {
+      "name": "smug",
+      "img": "thumbs/expressions/smug.jpg"
+    },
+    {
+      "name": "confused",
+      "img": "thumbs/expressions/confused.jpg"
+    },
+    {
+      "name": "deadpan",
+      "img": "thumbs/expressions/deadpan.jpg"
+    },
+    {
+      "name": "terrified",
+      "img": "thumbs/expressions/terrified.jpg"
+    },
+    {
+      "name": "pleading",
+      "img": "thumbs/expressions/pleading.jpg"
+    },
+    {
+      "name": "determined",
+      "img": "thumbs/expressions/determined.jpg"
+    },
+    {
+      "name": "evil_laugh",
+      "img": "thumbs/expressions/evil_laugh.jpg"
+    },
+    {
+      "name": "whisper",
+      "img": "thumbs/expressions/whisper.jpg"
+    },
+    {
+      "name": "scream",
+      "img": "thumbs/expressions/scream.jpg"
+    },
+    {
+      "name": "relief",
+      "img": "thumbs/expressions/relief.jpg"
+    },
+    {
+      "name": "guilty",
+      "img": "thumbs/expressions/guilty.jpg"
+    },
+    {
+      "name": "hypnotized",
+      "img": "thumbs/expressions/hypnotized.jpg"
+    },
+    {
+      "name": "soul_out",
+      "img": "thumbs/expressions/soul_out.jpg"
+    },
+    {
+      "name": "shock_freeze",
+      "img": "thumbs/expressions/shock_freeze.jpg"
     }
   ],
   "props": [
@@ -1677,59 +1741,425 @@
     }
   ],
   "actions": [
-    "clap",
-    "wave",
-    "point",
-    "cheer",
-    "jump",
-    "dance",
-    "bow",
-    "slam",
-    "facepalm",
-    "shrug",
-    "think",
-    "yawn",
-    "stretch",
-    "tremble",
-    "shake",
-    "scared",
-    "cry",
-    "laugh",
-    "nod",
-    "headshake",
-    "look",
-    "talk",
-    "hold",
-    "show",
-    "fall",
-    "faint",
-    "spin",
-    "panic",
-    "salute",
-    "flex",
-    "type",
-    "eat",
-    "sneak",
-    "kneel",
-    "hug",
-    "sleepstand",
-    "chase",
-    "runplace",
-    "headhold",
-    "flip",
-    "bowleg",
-    "bowpose",
-    "bowgrow",
-    "headgrow",
-    "necklen",
-    "floatup",
-    "kick",
-    "dribble",
-    "siuu",
-    "dip",
-    "squeeze",
-    "hunch",
-    "wai",
-    "pose"
+    {
+      "name": "clap",
+      "img": "thumbs/actions/clap.jpg"
+    },
+    {
+      "name": "wave",
+      "img": "thumbs/actions/wave.jpg"
+    },
+    {
+      "name": "point",
+      "img": "thumbs/actions/point.jpg"
+    },
+    {
+      "name": "cheer",
+      "img": "thumbs/actions/cheer.jpg"
+    },
+    {
+      "name": "jump",
+      "img": "thumbs/actions/jump.jpg"
+    },
+    {
+      "name": "dance",
+      "img": "thumbs/actions/dance.jpg"
+    },
+    {
+      "name": "bow",
+      "img": "thumbs/actions/bow.jpg"
+    },
+    {
+      "name": "slam",
+      "img": "thumbs/actions/slam.jpg"
+    },
+    {
+      "name": "facepalm",
+      "img": "thumbs/actions/facepalm.jpg"
+    },
+    {
+      "name": "shrug",
+      "img": "thumbs/actions/shrug.jpg"
+    },
+    {
+      "name": "think",
+      "img": "thumbs/actions/think.jpg"
+    },
+    {
+      "name": "yawn",
+      "img": "thumbs/actions/yawn.jpg"
+    },
+    {
+      "name": "stretch",
+      "img": "thumbs/actions/stretch.jpg"
+    },
+    {
+      "name": "tremble",
+      "img": "thumbs/actions/tremble.jpg"
+    },
+    {
+      "name": "shake",
+      "img": "thumbs/actions/shake.jpg"
+    },
+    {
+      "name": "scared",
+      "img": "thumbs/actions/scared.jpg"
+    },
+    {
+      "name": "cry",
+      "img": "thumbs/actions/cry.jpg"
+    },
+    {
+      "name": "laugh",
+      "img": "thumbs/actions/laugh.jpg"
+    },
+    {
+      "name": "nod",
+      "img": "thumbs/actions/nod.jpg"
+    },
+    {
+      "name": "headshake",
+      "img": "thumbs/actions/headshake.jpg"
+    },
+    {
+      "name": "look",
+      "img": "thumbs/actions/look.jpg"
+    },
+    {
+      "name": "talk",
+      "img": "thumbs/actions/talk.jpg"
+    },
+    {
+      "name": "hold",
+      "img": "thumbs/actions/hold.jpg"
+    },
+    {
+      "name": "show",
+      "img": "thumbs/actions/show.jpg"
+    },
+    {
+      "name": "fall",
+      "img": "thumbs/actions/fall.jpg"
+    },
+    {
+      "name": "faint",
+      "img": "thumbs/actions/faint.jpg"
+    },
+    {
+      "name": "spin",
+      "img": "thumbs/actions/spin.jpg"
+    },
+    {
+      "name": "panic",
+      "img": "thumbs/actions/panic.jpg"
+    },
+    {
+      "name": "salute",
+      "img": "thumbs/actions/salute.jpg"
+    },
+    {
+      "name": "flex",
+      "img": "thumbs/actions/flex.jpg"
+    },
+    {
+      "name": "type",
+      "img": "thumbs/actions/type.jpg"
+    },
+    {
+      "name": "eat",
+      "img": "thumbs/actions/eat.jpg"
+    },
+    {
+      "name": "sneak",
+      "img": "thumbs/actions/sneak.jpg"
+    },
+    {
+      "name": "kneel",
+      "img": "thumbs/actions/kneel.jpg"
+    },
+    {
+      "name": "hug",
+      "img": "thumbs/actions/hug.jpg"
+    },
+    {
+      "name": "sleepstand",
+      "img": "thumbs/actions/sleepstand.jpg"
+    },
+    {
+      "name": "chase",
+      "img": "thumbs/actions/chase.jpg"
+    },
+    {
+      "name": "runplace",
+      "img": "thumbs/actions/runplace.jpg"
+    },
+    {
+      "name": "headhold",
+      "img": "thumbs/actions/headhold.jpg"
+    },
+    {
+      "name": "flip",
+      "img": "thumbs/actions/flip.jpg"
+    },
+    {
+      "name": "bowleg",
+      "img": "thumbs/actions/bowleg.jpg"
+    },
+    {
+      "name": "bowpose",
+      "img": "thumbs/actions/bowpose.jpg"
+    },
+    {
+      "name": "bowgrow",
+      "img": "thumbs/actions/bowgrow.jpg"
+    },
+    {
+      "name": "headgrow",
+      "img": "thumbs/actions/headgrow.jpg"
+    },
+    {
+      "name": "necklen",
+      "img": "thumbs/actions/necklen.jpg"
+    },
+    {
+      "name": "floatup",
+      "img": "thumbs/actions/floatup.jpg"
+    },
+    {
+      "name": "kick",
+      "img": "thumbs/actions/kick.jpg"
+    },
+    {
+      "name": "dribble",
+      "img": "thumbs/actions/dribble.jpg"
+    },
+    {
+      "name": "siuu",
+      "img": "thumbs/actions/siuu.jpg"
+    },
+    {
+      "name": "dip",
+      "img": "thumbs/actions/dip.jpg"
+    },
+    {
+      "name": "squeeze",
+      "img": "thumbs/actions/squeeze.jpg"
+    },
+    {
+      "name": "hunch",
+      "img": "thumbs/actions/hunch.jpg"
+    },
+    {
+      "name": "wai",
+      "img": "thumbs/actions/wai.jpg"
+    },
+    {
+      "name": "startle",
+      "img": "thumbs/actions/startle.jpg"
+    },
+    {
+      "name": "shock_recoil",
+      "img": "thumbs/actions/shock_recoil.jpg"
+    },
+    {
+      "name": "gasp_cover",
+      "img": "thumbs/actions/gasp_cover.jpg"
+    },
+    {
+      "name": "double_take",
+      "img": "thumbs/actions/double_take.jpg"
+    },
+    {
+      "name": "jaw_drop",
+      "img": "thumbs/actions/jaw_drop.jpg"
+    },
+    {
+      "name": "sweat_wipe",
+      "img": "thumbs/actions/sweat_wipe.jpg"
+    },
+    {
+      "name": "cower",
+      "img": "thumbs/actions/cower.jpg"
+    },
+    {
+      "name": "freeze",
+      "img": "thumbs/actions/freeze.jpg"
+    },
+    {
+      "name": "cover_ears",
+      "img": "thumbs/actions/cover_ears.jpg"
+    },
+    {
+      "name": "cover_eyes",
+      "img": "thumbs/actions/cover_eyes.jpg"
+    },
+    {
+      "name": "hold_laugh",
+      "img": "thumbs/actions/hold_laugh.jpg"
+    },
+    {
+      "name": "belly_laugh",
+      "img": "thumbs/actions/belly_laugh.jpg"
+    },
+    {
+      "name": "slow_clap",
+      "img": "thumbs/actions/slow_clap.jpg"
+    },
+    {
+      "name": "angry_stomp",
+      "img": "thumbs/actions/angry_stomp.jpg"
+    },
+    {
+      "name": "rage",
+      "img": "thumbs/actions/rage.jpg"
+    },
+    {
+      "name": "beg",
+      "img": "thumbs/actions/beg.jpg"
+    },
+    {
+      "name": "pray",
+      "img": "thumbs/actions/pray.jpg"
+    },
+    {
+      "name": "explain",
+      "img": "thumbs/actions/explain.jpg"
+    },
+    {
+      "name": "rant",
+      "img": "thumbs/actions/rant.jpg"
+    },
+    {
+      "name": "whisper",
+      "img": "thumbs/actions/whisper.jpg"
+    },
+    {
+      "name": "shush",
+      "img": "thumbs/actions/shush.jpg"
+    },
+    {
+      "name": "stop_hand",
+      "img": "thumbs/actions/stop_hand.jpg"
+    },
+    {
+      "name": "beckon",
+      "img": "thumbs/actions/beckon.jpg"
+    },
+    {
+      "name": "dismiss",
+      "img": "thumbs/actions/dismiss.jpg"
+    },
+    {
+      "name": "arms_crossed",
+      "img": "thumbs/actions/arms_crossed.jpg"
+    },
+    {
+      "name": "hands_hips",
+      "img": "thumbs/actions/hands_hips.jpg"
+    },
+    {
+      "name": "dramatic_point",
+      "img": "thumbs/actions/dramatic_point.jpg"
+    },
+    {
+      "name": "count_fingers",
+      "img": "thumbs/actions/count_fingers.jpg"
+    },
+    {
+      "name": "suspicious",
+      "img": "thumbs/actions/suspicious.jpg"
+    },
+    {
+      "name": "peek",
+      "img": "thumbs/actions/peek.jpg"
+    },
+    {
+      "name": "phone_scroll",
+      "img": "thumbs/actions/phone_scroll.jpg"
+    },
+    {
+      "name": "phone_call",
+      "img": "thumbs/actions/phone_call.jpg"
+    },
+    {
+      "name": "selfie",
+      "img": "thumbs/actions/selfie.jpg"
+    },
+    {
+      "name": "write",
+      "img": "thumbs/actions/write.jpg"
+    },
+    {
+      "name": "read",
+      "img": "thumbs/actions/read.jpg"
+    },
+    {
+      "name": "drink",
+      "img": "thumbs/actions/drink.jpg"
+    },
+    {
+      "name": "wake_up",
+      "img": "thumbs/actions/wake_up.jpg"
+    },
+    {
+      "name": "knock",
+      "img": "thumbs/actions/knock.jpg"
+    },
+    {
+      "name": "reach",
+      "img": "thumbs/actions/reach.jpg"
+    },
+    {
+      "name": "press_button",
+      "img": "thumbs/actions/press_button.jpg"
+    },
+    {
+      "name": "throw",
+      "img": "thumbs/actions/throw.jpg"
+    },
+    {
+      "name": "catch",
+      "img": "thumbs/actions/catch.jpg"
+    },
+    {
+      "name": "push_heavy",
+      "img": "thumbs/actions/push_heavy.jpg"
+    },
+    {
+      "name": "carry",
+      "img": "thumbs/actions/carry.jpg"
+    },
+    {
+      "name": "dive",
+      "img": "thumbs/actions/dive.jpg"
+    },
+    {
+      "name": "stumble",
+      "img": "thumbs/actions/stumble.jpg"
+    },
+    {
+      "name": "collapse",
+      "img": "thumbs/actions/collapse.jpg"
+    },
+    {
+      "name": "tiptoe",
+      "img": "thumbs/actions/tiptoe.jpg"
+    },
+    {
+      "name": "victory",
+      "img": "thumbs/actions/victory.jpg"
+    },
+    {
+      "name": "check_watch",
+      "img": "thumbs/actions/check_watch.jpg"
+    },
+    {
+      "name": "mic_drop",
+      "img": "thumbs/actions/mic_drop.jpg"
+    },
+    {
+      "name": "levitate",
+      "img": "thumbs/actions/levitate.jpg"
+    }
   ]
 }
