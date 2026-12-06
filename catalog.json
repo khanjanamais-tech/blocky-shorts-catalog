@@ -6,7 +6,7 @@
     "characters": 43,
     "expressions": 60,
     "props": 123,
-    "actions": 105
+    "actions": 106
   },
   "sets": [
     {
@@ -2164,6 +2164,10 @@
     {
       "name": "levitate",
       "img": "thumbs/actions/levitate.jpg"
+    },
+    {
+      "name": "whip_turn",
+      "img": "thumbs/actions/whip_turn.jpg"
     }
   ]
 }
