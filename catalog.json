@@ -6,7 +6,7 @@
     "characters": 43,
     "expressions": 60,
     "props": 123,
-    "actions": 106
+    "actions": 107
   },
   "sets": [
     {
@@ -1768,6 +1768,10 @@
     {
       "name": "dance",
       "img": "thumbs/actions/dance.jpg"
+    },
+    {
+      "name": "saiyo_dance",
+      "img": "thumbs/actions/saiyo_dance.jpg"
     },
     {
       "name": "bow",
