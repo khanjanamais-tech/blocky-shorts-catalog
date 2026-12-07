@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "counts": {
-    "sets": 44,
+    "sets": 47,
     "moods": 9,
     "characters": 43,
-    "expressions": 60,
-    "props": 123,
-    "actions": 107
+    "expressions": 61,
+    "props": 141,
+    "actions": 112
   },
   "sets": [
     {
@@ -742,6 +742,63 @@
       "defaultMood": "day",
       "th": "ห้องน้ำบ้าน (กระจก + ประตู)",
       "img": "thumbs/sets/bathroom.jpg"
+    },
+    {
+      "name": "crystal_mine",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "center",
+        "left",
+        "right",
+        "mine1",
+        "mine2",
+        "mine3",
+        "mine4",
+        "cart",
+        "wheel"
+      ],
+      "defaultMood": "day",
+      "th": "crystal_mine",
+      "img": "thumbs/sets/crystal_mine.jpg"
+    },
+    {
+      "name": "secret_airstrip",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "victor",
+        "guard1",
+        "guard2",
+        "ramp",
+        "peek",
+        "center",
+        "plane",
+        "left",
+        "right"
+      ],
+      "defaultMood": "day",
+      "th": "secret_airstrip",
+      "img": "thumbs/sets/secret_airstrip.jpg"
+    },
+    {
+      "name": "water_tower",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "catwalk",
+        "ladder",
+        "top",
+        "top_front",
+        "hatch",
+        "edge",
+        "guard_left",
+        "guard_right",
+        "center"
+      ],
+      "defaultMood": "day",
+      "th": "water_tower",
+      "img": "thumbs/sets/water_tower.jpg"
     }
   ],
   "moods": [
@@ -1248,6 +1305,10 @@
     {
       "name": "shock_freeze",
       "img": "thumbs/expressions/shock_freeze.jpg"
+    },
+    {
+      "name": "virus",
+      "img": "thumbs/expressions/virus.jpg"
     }
   ],
   "props": [
@@ -1742,6 +1803,78 @@
     {
       "name": "red_thread",
       "img": "thumbs/props/red_thread.jpg"
+    },
+    {
+      "name": "happy_pill",
+      "img": "thumbs/props/happy_pill.jpg"
+    },
+    {
+      "name": "storm_drain",
+      "img": "thumbs/props/storm_drain.jpg"
+    },
+    {
+      "name": "steak_plate",
+      "img": "thumbs/props/steak_plate.jpg"
+    },
+    {
+      "name": "stale_bread",
+      "img": "thumbs/props/stale_bread.jpg"
+    },
+    {
+      "name": "pickaxe",
+      "img": "thumbs/props/pickaxe.jpg"
+    },
+    {
+      "name": "purple_crystal_crate",
+      "img": "thumbs/props/purple_crystal_crate.jpg"
+    },
+    {
+      "name": "antidote_bottle",
+      "img": "thumbs/props/antidote_bottle.jpg"
+    },
+    {
+      "name": "rifle",
+      "img": "thumbs/props/rifle.jpg"
+    },
+    {
+      "name": "lab_coat_pile",
+      "img": "thumbs/props/lab_coat_pile.jpg"
+    },
+    {
+      "name": "sprinkler",
+      "img": "thumbs/props/sprinkler.jpg"
+    },
+    {
+      "name": "minecart",
+      "img": "thumbs/props/minecart.jpg"
+    },
+    {
+      "name": "hoco_e94",
+      "img": "thumbs/props/hoco_e94.jpg"
+    },
+    {
+      "name": "dog_bowl",
+      "img": "thumbs/props/dog_bowl.jpg"
+    },
+    {
+      "name": "moo_ping",
+      "img": "thumbs/props/moo_ping.jpg"
+    },
+    {
+      "name": "chicken_leg",
+      "img": "thumbs/props/chicken_leg.jpg"
+    },
+    {
+      "name": "gps_phone",
+      "img": "thumbs/props/gps_phone.jpg"
+    },
+    {
+      "name": "server_core",
+      "img": "thumbs/props/server_core.jpg"
+    },
+    {
+      "name": "power_plug",
+      "img": "thumbs/props/power_plug.jpg"
     }
   ],
   "actions": [
@@ -2172,6 +2305,26 @@
     {
       "name": "whip_turn",
       "img": "thumbs/actions/whip_turn.jpg"
+    },
+    {
+      "name": "mine",
+      "img": "thumbs/actions/mine.jpg"
+    },
+    {
+      "name": "climb",
+      "img": "thumbs/actions/climb.jpg"
+    },
+    {
+      "name": "pour",
+      "img": "thumbs/actions/pour.jpg"
+    },
+    {
+      "name": "aim",
+      "img": "thumbs/actions/aim.jpg"
+    },
+    {
+      "name": "hand_out",
+      "img": "thumbs/actions/hand_out.jpg"
     }
   ]
 }
