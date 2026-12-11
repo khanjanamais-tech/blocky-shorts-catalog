@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "counts": {
-    "sets": 47,
+    "sets": 52,
     "moods": 9,
     "characters": 43,
     "expressions": 61,
-    "props": 141,
-    "actions": 112
+    "props": 160,
+    "actions": 126
   },
   "sets": [
     {
@@ -799,6 +799,103 @@
       "defaultMood": "day",
       "th": "water_tower",
       "img": "thumbs/sets/water_tower.jpg"
+    },
+    {
+      "name": "gravity_dome",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "center",
+        "road",
+        "sidewalk",
+        "pole",
+        "rooftop",
+        "midair",
+        "core_airlock",
+        "ceiling",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "gravity_dome",
+      "img": "thumbs/sets/gravity_dome.jpg"
+    },
+    {
+      "name": "gravity_core_room",
+      "interior": true,
+      "large": false,
+      "spots": [
+        "center",
+        "button",
+        "lever",
+        "window",
+        "door"
+      ],
+      "defaultMood": "day",
+      "th": "gravity_core_room",
+      "img": "thumbs/sets/gravity_core_room.jpg"
+    },
+    {
+      "name": "four_houses_arena",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "lineup1",
+        "lineup2",
+        "lineup3",
+        "lineup4",
+        "duel_l",
+        "duel_r",
+        "sniper_roof",
+        "tower_base",
+        "gate",
+        "left",
+        "right",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "four_houses_arena",
+      "img": "thumbs/sets/four_houses_arena.jpg"
+    },
+    {
+      "name": "bloodline_plaza",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "scanner",
+        "bully",
+        "front",
+        "left",
+        "right",
+        "steps",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "bloodline_plaza",
+      "img": "thumbs/sets/bloodline_plaza.jpg"
+    },
+    {
+      "name": "slum_wall_breach",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "fence",
+        "fence_front",
+        "hero_breach",
+        "fallen_fire",
+        "fallen_stone",
+        "grunt",
+        "weapon_sword",
+        "weapon_shield",
+        "breach_center",
+        "alley_l",
+        "alley_r",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "slum_wall_breach",
+      "img": "thumbs/sets/slum_wall_breach.jpg"
     }
   ],
   "moods": [
@@ -1875,6 +1972,82 @@
     {
       "name": "power_plug",
       "img": "thumbs/props/power_plug.jpg"
+    },
+    {
+      "name": "cane",
+      "img": "thumbs/props/cane.jpg"
+    },
+    {
+      "name": "phone_dead",
+      "img": "thumbs/props/phone_dead.jpg"
+    },
+    {
+      "name": "puddle",
+      "img": "thumbs/props/puddle.jpg"
+    },
+    {
+      "name": "scissors",
+      "img": "thumbs/props/scissors.jpg"
+    },
+    {
+      "name": "puppet_rig",
+      "img": "thumbs/props/puppet_rig.jpg"
+    },
+    {
+      "name": "fire_extinguisher",
+      "img": "thumbs/props/fire_extinguisher.jpg"
+    },
+    {
+      "name": "fire_truck",
+      "img": "thumbs/props/fire_truck.jpg"
+    },
+    {
+      "name": "shipping_container",
+      "img": "thumbs/props/shipping_container.jpg"
+    },
+    {
+      "name": "wagyu_steak",
+      "img": "thumbs/props/wagyu_steak.jpg"
+    },
+    {
+      "name": "fish_sauce_rice",
+      "img": "thumbs/props/fish_sauce_rice.jpg"
+    },
+    {
+      "name": "toothpick",
+      "img": "thumbs/props/toothpick.jpg"
+    },
+    {
+      "name": "gacha_capsule",
+      "img": "thumbs/props/gacha_capsule.jpg"
+    },
+    {
+      "name": "fire_greatsword",
+      "img": "thumbs/props/fire_greatsword.jpg"
+    },
+    {
+      "name": "wind_railgun",
+      "img": "thumbs/props/wind_railgun.jpg"
+    },
+    {
+      "name": "stone_tower_shield",
+      "img": "thumbs/props/stone_tower_shield.jpg"
+    },
+    {
+      "name": "shadow_dagger",
+      "img": "thumbs/props/shadow_dagger.jpg"
+    },
+    {
+      "name": "red_lightning",
+      "img": "thumbs/props/red_lightning.jpg"
+    },
+    {
+      "name": "energy_blast",
+      "img": "thumbs/props/energy_blast.jpg"
+    },
+    {
+      "name": "awakening_aura",
+      "img": "thumbs/props/awakening_aura.jpg"
     }
   ],
   "actions": [
@@ -2325,6 +2498,62 @@
     {
       "name": "hand_out",
       "img": "thumbs/actions/hand_out.jpg"
+    },
+    {
+      "name": "grab_pole",
+      "img": "thumbs/actions/grab_pole.jpg"
+    },
+    {
+      "name": "zero_g_flip",
+      "img": "thumbs/actions/zero_g_flip.jpg"
+    },
+    {
+      "name": "zero_g_spin",
+      "img": "thumbs/actions/zero_g_spin.jpg"
+    },
+    {
+      "name": "zero_g_float",
+      "img": "thumbs/actions/zero_g_float.jpg"
+    },
+    {
+      "name": "zero_g_jet",
+      "img": "thumbs/actions/zero_g_jet.jpg"
+    },
+    {
+      "name": "push_lever",
+      "img": "thumbs/actions/push_lever.jpg"
+    },
+    {
+      "name": "sword_slash",
+      "img": "thumbs/actions/sword_slash.jpg"
+    },
+    {
+      "name": "railgun_aim",
+      "img": "thumbs/actions/railgun_aim.jpg"
+    },
+    {
+      "name": "shield_guard",
+      "img": "thumbs/actions/shield_guard.jpg"
+    },
+    {
+      "name": "dagger_strike",
+      "img": "thumbs/actions/dagger_strike.jpg"
+    },
+    {
+      "name": "shock_zap",
+      "img": "thumbs/actions/shock_zap.jpg"
+    },
+    {
+      "name": "grip_fence",
+      "img": "thumbs/actions/grip_fence.jpg"
+    },
+    {
+      "name": "dual_awaken",
+      "img": "thumbs/actions/dual_awaken.jpg"
+    },
+    {
+      "name": "push_shove",
+      "img": "thumbs/actions/push_shove.jpg"
     }
   ]
 }
