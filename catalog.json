@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-12-11",
   "counts": {
-    "sets": 52,
+    "sets": 53,
     "moods": 9,
     "characters": 43,
     "expressions": 61,
-    "props": 160,
+    "props": 163,
     "actions": 126
   },
   "sets": [
@@ -896,6 +896,23 @@
       "defaultMood": "day",
       "th": "slum_wall_breach",
       "img": "thumbs/sets/slum_wall_breach.jpg"
+    },
+    {
+      "name": "tower_summit",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "core",
+        "console",
+        "steps",
+        "left",
+        "right",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "tower_summit",
+      "img": "thumbs/sets/tower_summit.jpg"
     }
   ],
   "moods": [
@@ -2048,6 +2065,18 @@
     {
       "name": "awakening_aura",
       "img": "thumbs/props/awakening_aura.jpg"
+    },
+    {
+      "name": "shadow_warp_smoke",
+      "img": "thumbs/props/shadow_warp_smoke.jpg"
+    },
+    {
+      "name": "fire_wave_slash",
+      "img": "thumbs/props/fire_wave_slash.jpg"
+    },
+    {
+      "name": "mookata_grill",
+      "img": "thumbs/props/mookata_grill.jpg"
     }
   ],
   "actions": [
