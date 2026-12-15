@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-15",
   "counts": {
-    "sets": 53,
+    "sets": 54,
     "moods": 9,
     "characters": 43,
     "expressions": 61,
-    "props": 163,
+    "props": 169,
     "actions": 126
   },
   "sets": [
     {
       "name": "plaza",
       "interior": false,
-      "large": false,
+      "large": true,
       "spots": [
         "center",
         "front",
@@ -30,7 +30,7 @@
     {
       "name": "street",
       "interior": false,
-      "large": false,
+      "large": true,
       "spots": [
         "sidewalk",
         "center",
@@ -333,7 +333,7 @@
     {
       "name": "park",
       "interior": false,
-      "large": false,
+      "large": true,
       "spots": [
         "center",
         "bridge",
@@ -432,7 +432,7 @@
     {
       "name": "suburb",
       "interior": false,
-      "large": false,
+      "large": true,
       "spots": [
         "road",
         "center",
@@ -913,6 +913,23 @@
       "defaultMood": "day",
       "th": "tower_summit",
       "img": "thumbs/sets/tower_summit.jpg"
+    },
+    {
+      "name": "ring_citadel",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "plaza",
+        "tablet",
+        "bridge",
+        "under",
+        "outer",
+        "spire"
+      ],
+      "defaultMood": "day",
+      "th": "ring_citadel",
+      "img": "thumbs/sets/ring_citadel.jpg"
     }
   ],
   "moods": [
@@ -2077,6 +2094,30 @@
     {
       "name": "mookata_grill",
       "img": "thumbs/props/mookata_grill.jpg"
+    },
+    {
+      "name": "golden_footprint",
+      "img": "thumbs/props/golden_footprint.jpg"
+    },
+    {
+      "name": "golden_dust",
+      "img": "thumbs/props/golden_dust.jpg"
+    },
+    {
+      "name": "cracked_phone",
+      "img": "thumbs/props/cracked_phone.jpg"
+    },
+    {
+      "name": "giant_egg",
+      "img": "thumbs/props/giant_egg.jpg"
+    },
+    {
+      "name": "sponge",
+      "img": "thumbs/props/sponge.jpg"
+    },
+    {
+      "name": "broom",
+      "img": "thumbs/props/broom.jpg"
     }
   ],
   "actions": [
