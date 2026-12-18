@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-18",
   "counts": {
-    "sets": 54,
+    "sets": 55,
     "moods": 9,
     "characters": 43,
     "expressions": 61,
-    "props": 169,
-    "actions": 126
+    "props": 195,
+    "actions": 127
   },
   "sets": [
     {
@@ -304,6 +304,7 @@
       "spots": [
         "center",
         "edge",
+        "ledge",
         "left",
         "right",
         "door",
@@ -930,6 +931,30 @@
       "defaultMood": "day",
       "th": "ring_citadel",
       "img": "thumbs/sets/ring_citadel.jpg"
+    },
+    {
+      "name": "demigod_camp",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "campfire",
+        "ceremony",
+        "shrine",
+        "stream",
+        "bank",
+        "bank_left",
+        "bank_right",
+        "woods",
+        "far_bank",
+        "bridge",
+        "ares_cabin",
+        "athena_cabin",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "demigod_camp",
+      "img": "thumbs/sets/demigod_camp.jpg"
     }
   ],
   "moods": [
@@ -2118,6 +2143,110 @@
     {
       "name": "broom",
       "img": "thumbs/props/broom.jpg"
+    },
+    {
+      "name": "sketchbook",
+      "img": "thumbs/props/sketchbook.jpg"
+    },
+    {
+      "name": "spirit_petals",
+      "img": "thumbs/props/spirit_petals.jpg"
+    },
+    {
+      "name": "god_symbol",
+      "img": "thumbs/props/god_symbol.jpg"
+    },
+    {
+      "name": "wooden_sword",
+      "img": "thumbs/props/wooden_sword.jpg"
+    },
+    {
+      "name": "water_wall",
+      "img": "thumbs/props/water_wall.jpg"
+    },
+    {
+      "name": "water_dragon",
+      "img": "thumbs/props/water_dragon.jpg"
+    },
+    {
+      "name": "steam_burst",
+      "img": "thumbs/props/steam_burst.jpg"
+    },
+    {
+      "name": "camp_flag",
+      "img": "thumbs/props/camp_flag.jpg"
+    },
+    {
+      "name": "golden_lightning",
+      "img": "thumbs/props/golden_lightning.jpg"
+    },
+    {
+      "name": "stop_sign",
+      "img": "thumbs/props/stop_sign.jpg"
+    },
+    {
+      "name": "traffic_light_nored",
+      "img": "thumbs/props/traffic_light_nored.jpg"
+    },
+    {
+      "name": "strawberry_cone",
+      "img": "thumbs/props/strawberry_cone.jpg"
+    },
+    {
+      "name": "giant_lollipop",
+      "img": "thumbs/props/giant_lollipop.jpg"
+    },
+    {
+      "name": "spray_can",
+      "img": "thumbs/props/spray_can.jpg"
+    },
+    {
+      "name": "mayor_statue",
+      "img": "thumbs/props/mayor_statue.jpg"
+    },
+    {
+      "name": "missing_poster",
+      "img": "thumbs/props/missing_poster.jpg"
+    },
+    {
+      "name": "yellow_shoe",
+      "img": "thumbs/props/yellow_shoe.jpg"
+    },
+    {
+      "name": "blood_puddle",
+      "img": "thumbs/props/blood_puddle.jpg"
+    },
+    {
+      "name": "wooden_boards",
+      "img": "thumbs/props/wooden_boards.jpg"
+    },
+    {
+      "name": "draped_cloak",
+      "img": "thumbs/props/draped_cloak.jpg"
+    },
+    {
+      "name": "lava_floor",
+      "img": "thumbs/props/lava_floor.jpg"
+    },
+    {
+      "name": "folding_chair",
+      "img": "thumbs/props/folding_chair.jpg"
+    },
+    {
+      "name": "backpack_prop",
+      "img": "thumbs/props/backpack_prop.jpg"
+    },
+    {
+      "name": "curry_bag",
+      "img": "thumbs/props/curry_bag.jpg"
+    },
+    {
+      "name": "utility_pole",
+      "img": "thumbs/props/utility_pole.jpg"
+    },
+    {
+      "name": "homework_stack",
+      "img": "thumbs/props/homework_stack.jpg"
     }
   ],
   "actions": [
@@ -2228,6 +2357,10 @@
     {
       "name": "faint",
       "img": "thumbs/actions/faint.jpg"
+    },
+    {
+      "name": "fall_off",
+      "img": "thumbs/actions/fall_off.jpg"
     },
     {
       "name": "spin",
