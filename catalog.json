@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "counts": {
-    "sets": 55,
+    "sets": 59,
     "moods": 9,
     "characters": 43,
     "expressions": 61,
-    "props": 195,
+    "props": 199,
     "actions": 127
   },
   "sets": [
@@ -955,6 +955,93 @@
       "defaultMood": "day",
       "th": "demigod_camp",
       "img": "thumbs/sets/demigod_camp.jpg"
+    },
+    {
+      "name": "walled_town",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "center",
+        "plaza",
+        "bread_a",
+        "bread_b",
+        "bread_c",
+        "stall",
+        "kids",
+        "kids2",
+        "kids3",
+        "gate",
+        "gate_left",
+        "gate_right",
+        "gate_far",
+        "gate_wide",
+        "channel",
+        "channel_side",
+        "aerial"
+      ],
+      "defaultMood": "day",
+      "th": "walled_town",
+      "img": "thumbs/sets/walled_town.jpg"
+    },
+    {
+      "name": "fog_walk",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "start",
+        "mid",
+        "clearing",
+        "far",
+        "near_sign"
+      ],
+      "defaultMood": "day",
+      "th": "fog_walk",
+      "img": "thumbs/sets/fog_walk.jpg"
+    },
+    {
+      "name": "atlas_valley",
+      "interior": false,
+      "large": true,
+      "spots": [
+        "hilltop",
+        "ridge",
+        "edge",
+        "brother",
+        "overlook",
+        "obs",
+        "obs_door",
+        "hero_b",
+        "swing",
+        "vista"
+      ],
+      "defaultMood": "day",
+      "th": "atlas_valley",
+      "img": "thumbs/sets/atlas_valley.jpg"
+    },
+    {
+      "name": "observatory",
+      "interior": true,
+      "large": false,
+      "spots": [
+        "center",
+        "center_left",
+        "center_right",
+        "monitor_actor",
+        "graph_actor",
+        "desk",
+        "window_actor",
+        "window_left",
+        "window_right",
+        "glass_a",
+        "glass_b",
+        "graph",
+        "monitors",
+        "window",
+        "wide"
+      ],
+      "defaultMood": "day",
+      "th": "observatory",
+      "img": "thumbs/sets/observatory.jpg"
     }
   ],
   "moods": [
@@ -2247,6 +2334,22 @@
     {
       "name": "homework_stack",
       "img": "thumbs/props/homework_stack.jpg"
+    },
+    {
+      "name": "relay_radio",
+      "img": "thumbs/props/relay_radio.jpg"
+    },
+    {
+      "name": "gas_mask",
+      "img": "thumbs/props/gas_mask.jpg"
+    },
+    {
+      "name": "bread",
+      "img": "thumbs/props/bread.jpg"
+    },
+    {
+      "name": "lab_coat_gift",
+      "img": "thumbs/props/lab_coat_gift.jpg"
     }
   ],
   "actions": [
