@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "counts": {
     "sets": 59,
     "moods": 9,
     "characters": 43,
-    "expressions": 61,
-    "props": 199,
-    "actions": 127
+    "expressions": 65,
+    "props": 204,
+    "actions": 133
   },
   "sets": [
     {
@@ -1552,6 +1552,22 @@
     {
       "name": "virus",
       "img": "thumbs/expressions/virus.jpg"
+    },
+    {
+      "name": "panicked_sweat",
+      "img": "thumbs/expressions/panicked_sweat.jpg"
+    },
+    {
+      "name": "manic",
+      "img": "thumbs/expressions/manic.jpg"
+    },
+    {
+      "name": "sparkle_proud",
+      "img": "thumbs/expressions/sparkle_proud.jpg"
+    },
+    {
+      "name": "frozen_smile",
+      "img": "thumbs/expressions/frozen_smile.jpg"
     }
   ],
   "props": [
@@ -2350,6 +2366,26 @@
     {
       "name": "lab_coat_gift",
       "img": "thumbs/props/lab_coat_gift.jpg"
+    },
+    {
+      "name": "envelope",
+      "img": "thumbs/props/envelope.jpg"
+    },
+    {
+      "name": "key",
+      "img": "thumbs/props/key.jpg"
+    },
+    {
+      "name": "candle",
+      "img": "thumbs/props/candle.jpg"
+    },
+    {
+      "name": "clipboard",
+      "img": "thumbs/props/clipboard.jpg"
+    },
+    {
+      "name": "warning_cone",
+      "img": "thumbs/props/warning_cone.jpg"
     }
   ],
   "actions": [
@@ -2860,6 +2896,30 @@
     {
       "name": "push_shove",
       "img": "thumbs/actions/push_shove.jpg"
+    },
+    {
+      "name": "crawl_back",
+      "img": "thumbs/actions/crawl_back.jpg"
+    },
+    {
+      "name": "evil_rub",
+      "img": "thumbs/actions/evil_rub.jpg"
+    },
+    {
+      "name": "finger_gun",
+      "img": "thumbs/actions/finger_gun.jpg"
+    },
+    {
+      "name": "dramatic_kneel",
+      "img": "thumbs/actions/dramatic_kneel.jpg"
+    },
+    {
+      "name": "salute_cry",
+      "img": "thumbs/actions/salute_cry.jpg"
+    },
+    {
+      "name": "tiptoe_peek",
+      "img": "thumbs/actions/tiptoe_peek.jpg"
     }
   ]
 }
