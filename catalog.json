@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "counts": {
-    "sets": 59,
+    "sets": 66,
     "moods": 9,
     "characters": 43,
     "expressions": 65,
-    "props": 204,
+    "props": 216,
     "actions": 133
   },
   "sets": [
@@ -1042,6 +1042,110 @@
       "defaultMood": "day",
       "th": "observatory",
       "img": "thumbs/sets/observatory.jpg"
+    },
+    {
+      "name": "lake_memorial",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "center",
+        "dock",
+        "water"
+      ],
+      "defaultMood": "day",
+      "th": "ทะเลสาบอนุสรณ์ยามเย็น (พวงมาลัยลอยน้ำ)",
+      "img": "thumbs/sets/lake_memorial.jpg"
+    },
+    {
+      "name": "steve_cabin",
+      "interior": true,
+      "large": false,
+      "spots": [
+        "center",
+        "table",
+        "window",
+        "right"
+      ],
+      "defaultMood": "day",
+      "th": "บ้านไม้ชนบท (วิวท้องฟ้า)",
+      "img": "thumbs/sets/steve_cabin.jpg"
+    },
+    {
+      "name": "baxter_room",
+      "interior": true,
+      "large": false,
+      "spots": [
+        "center",
+        "window",
+        "left",
+        "right"
+      ],
+      "defaultMood": "day",
+      "th": "ห้องกระจกตึก Baxter / ห้องมืด",
+      "img": "thumbs/sets/baxter_room.jpg"
+    },
+    {
+      "name": "incursion_sky",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "center",
+        "edge",
+        "left",
+        "right"
+      ],
+      "defaultMood": "day",
+      "th": "ท้องฟ้าโลกชนกัน (Incursion)",
+      "img": "thumbs/sets/incursion_sky.jpg"
+    },
+    {
+      "name": "avengers_hq",
+      "interior": true,
+      "large": false,
+      "spots": [
+        "center",
+        "front",
+        "left1",
+        "left2",
+        "right1",
+        "right2",
+        "back_c",
+        "back_l",
+        "back_r"
+      ],
+      "defaultMood": "day",
+      "th": "ห้องประชุม Avengers Tower",
+      "img": "thumbs/sets/avengers_hq.jpg"
+    },
+    {
+      "name": "doomsday_battlefield",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "center",
+        "hero",
+        "left",
+        "right",
+        "clash_l",
+        "clash_r",
+        "far"
+      ],
+      "defaultMood": "day",
+      "th": "สมรภูมิ Doomsday (หมอกเขียวมรกต)",
+      "img": "thumbs/sets/doomsday_battlefield.jpg"
+    },
+    {
+      "name": "bifrost_pad",
+      "interior": false,
+      "large": false,
+      "spots": [
+        "center",
+        "left",
+        "right"
+      ],
+      "defaultMood": "day",
+      "th": "แท่นสะพานไบฟรอสต์ (Bifrost)",
+      "img": "thumbs/sets/bifrost_pad.jpg"
     }
   ],
   "moods": [
@@ -2386,6 +2490,54 @@
     {
       "name": "warning_cone",
       "img": "thumbs/props/warning_cone.jpg"
+    },
+    {
+      "name": "wifi_wreath",
+      "img": "thumbs/props/wifi_wreath.jpg"
+    },
+    {
+      "name": "cooling_powder",
+      "img": "thumbs/props/cooling_powder.jpg"
+    },
+    {
+      "name": "cap_shield",
+      "img": "thumbs/props/cap_shield.jpg"
+    },
+    {
+      "name": "stormbreaker",
+      "img": "thumbs/props/stormbreaker.jpg"
+    },
+    {
+      "name": "mjolnir",
+      "img": "thumbs/props/mjolnir.jpg"
+    },
+    {
+      "name": "history_scroll",
+      "img": "thumbs/props/history_scroll.jpg"
+    },
+    {
+      "name": "tissue_box",
+      "img": "thumbs/props/tissue_box.jpg"
+    },
+    {
+      "name": "tissue_robot",
+      "img": "thumbs/props/tissue_robot.jpg"
+    },
+    {
+      "name": "browser_portal",
+      "img": "thumbs/props/browser_portal.jpg"
+    },
+    {
+      "name": "optic_beam",
+      "img": "thumbs/props/optic_beam.jpg"
+    },
+    {
+      "name": "bifrost_beam",
+      "img": "thumbs/props/bifrost_beam.jpg"
+    },
+    {
+      "name": "doom_mask",
+      "img": "thumbs/props/doom_mask.jpg"
     }
   ],
   "actions": [
