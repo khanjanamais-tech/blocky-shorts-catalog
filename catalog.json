@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-23",
   "counts": {
     "sets": 66,
     "moods": 9,
     "characters": 43,
     "expressions": 65,
-    "props": 216,
+    "props": 222,
     "actions": 133
   },
   "sets": [
@@ -2492,6 +2492,10 @@
       "img": "thumbs/props/warning_cone.jpg"
     },
     {
+      "name": "nov_calendar",
+      "img": "thumbs/props/nov_calendar.jpg"
+    },
+    {
       "name": "wifi_wreath",
       "img": "thumbs/props/wifi_wreath.jpg"
     },
@@ -2538,6 +2542,26 @@
     {
       "name": "doom_mask",
       "img": "thumbs/props/doom_mask.jpg"
+    },
+    {
+      "name": "mortar_pestle",
+      "img": "thumbs/props/mortar_pestle.jpg"
+    },
+    {
+      "name": "pestle",
+      "img": "thumbs/props/pestle.jpg"
+    },
+    {
+      "name": "rice_cooker",
+      "img": "thumbs/props/rice_cooker.jpg"
+    },
+    {
+      "name": "somtum_plate",
+      "img": "thumbs/props/somtum_plate.jpg"
+    },
+    {
+      "name": "mini_tent",
+      "img": "thumbs/props/mini_tent.jpg"
     }
   ],
   "actions": [
