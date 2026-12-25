@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "counts": {
     "sets": 66,
     "moods": 9,
-    "characters": 43,
+    "characters": 58,
     "expressions": 65,
-    "props": 222,
+    "props": 225,
     "actions": 133
   },
   "sets": [
@@ -1196,6 +1196,96 @@
     }
   ],
   "characters": [
+    {
+      "name": "nut",
+      "th": "นัท (ตัวละครหลัก — เด็กผมตั้ง เสื้อฮู้ดเขียว+แจ็คเก็ตดำ)",
+      "img": "thumbs/characters/nut.jpg",
+      "hero": true
+    },
+    {
+      "name": "fah",
+      "th": "ฟ้า (เพื่อนสนิท — ผมหางม้า แจ็คเก็ตเขียวอมฟ้า)",
+      "img": "thumbs/characters/fah.jpg",
+      "main": true
+    },
+    {
+      "name": "ken",
+      "th": "เคน (คู่แข่งสายเท่ — ผมตั้งสีเงิน แจ็คเก็ตขาวเรืองแสง)",
+      "img": "thumbs/characters/ken.jpg",
+      "main": true
+    },
+    {
+      "name": "lita",
+      "th": "ลิตา (สายเนิร์ดไฮเทค — ผมบ๊อบน้ำเงิน แว่น+แจ็คเก็ตเรืองแสง)",
+      "img": "thumbs/characters/lita.jpg",
+      "main": true
+    },
+    {
+      "name": "jod",
+      "th": "จ๊อด (สายฮาเพื่อนซี้ — หมวกแก๊ปกลับหลัง แจ็คเก็ตส้ม #9)",
+      "img": "thumbs/characters/jod.jpg",
+      "main": true
+    },
+    {
+      "name": "mind",
+      "th": "มายด์ (สาวน่ารัก — ผมยาว เสื้อหัวใจ+กระโปรง)",
+      "img": "thumbs/characters/mind.jpg",
+      "main": true
+    },
+    {
+      "name": "boom",
+      "th": "บูม (สายบู๊ตัวใหญ่ — ผมตั้ง ผ้าพันคอแดง+แจ็คเก็ตดำ)",
+      "img": "thumbs/characters/boom.jpg",
+      "main": true
+    },
+    {
+      "name": "lung_som",
+      "th": "ลุงสม (คุณลุงข้างบ้าน — ผมหงอก หนวด+แว่น)",
+      "img": "thumbs/characters/lung_som.jpg",
+      "main": true
+    },
+    {
+      "name": "pa_noy",
+      "th": "ป้าน้อย (แม่ค้าใจดี — ผ้ากันเปื้อน+ผ้าขาวม้าคาดเอว)",
+      "img": "thumbs/characters/pa_noy.jpg",
+      "main": true
+    },
+    {
+      "name": "boss_win",
+      "th": "บอสวิน (ผู้บริหารสุดเนี้ยบ — สูท+แว่นกันแดด)",
+      "img": "thumbs/characters/boss_win.jpg",
+      "main": true
+    },
+    {
+      "name": "dr_ton",
+      "th": "ดร.ต้น (นักวิทยาศาสตร์ประจำแล็บ — เสื้อกาวน์เรืองแสง LAB)",
+      "img": "thumbs/characters/dr_ton.jpg",
+      "main": true
+    },
+    {
+      "name": "muad_ek",
+      "th": "หมวดเอก (ตำรวจสายลุย — หมวกตำรวจ+ป้าย P-09)",
+      "img": "thumbs/characters/muad_ek.jpg",
+      "main": true
+    },
+    {
+      "name": "ploy",
+      "th": "พลอย (สาวซ่าสายดนตรี — ผมมวยคู่+หูฟังม่วง)",
+      "img": "thumbs/characters/ploy.jpg",
+      "main": true
+    },
+    {
+      "name": "bank",
+      "th": "แบงค์ (หนุ่มพนักงานออฟฟิศ — แว่น+เนคไท+แจ็คเก็ตน้ำตาล)",
+      "img": "thumbs/characters/bank.jpg",
+      "main": true
+    },
+    {
+      "name": "shadow_x",
+      "th": "Shadow X (ตัวร้ายลึกลับ — ฮู้ดดำ+ผ้าคลุม+ตาแดงเรืองแสง)",
+      "img": "thumbs/characters/shadow_x.jpg",
+      "main": true
+    },
     {
       "name": "kid",
       "th": "เด็กหมวกแก๊ป",
@@ -2562,6 +2652,18 @@
     {
       "name": "mini_tent",
       "img": "thumbs/props/mini_tent.jpg"
+    },
+    {
+      "name": "neon_billboard",
+      "img": "thumbs/props/neon_billboard.jpg"
+    },
+    {
+      "name": "vending_smart",
+      "img": "thumbs/props/vending_smart.jpg"
+    },
+    {
+      "name": "wall_screen",
+      "img": "thumbs/props/wall_screen.jpg"
     }
   ],
   "actions": [
